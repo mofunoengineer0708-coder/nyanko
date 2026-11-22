@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="ja"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#13342f">
+<title>梅田 寿司ランチ比較｜口コミ・価格・地図で選ぶ7店</title>
+<meta name="description" content="梅田の寿司ランチを口コミの良い点・注意点、価格、駅からの位置で比較。寿司専門店を優先し、回転寿司系は参考扱い。2026年11月22日調査。">
+<meta property="og:title" content="梅田で、寿司ランチ。｜口コミと地図で選ぶ">
+<meta property="og:description" content="味・量・価格・行列・席の雰囲気まで見比べられる、寿司ランチ候補マップ。">
+<meta property="og:type" content="website">
+<style>
+:root{color-scheme:light;--ink:#183530;--sub:#52665d;--line:#dae3dd;--paper:#fbfaf6;--mint:#e9f2e9;--dark:#14382f;--green:#245e4d;--gold:#b4823c;--card:#fff;--shadow:0 7px 22px rgba(20,56,47,.075);font-family:system-ui,-apple-system,"Noto Sans JP","Hiragino Kaku Gothic ProN",Meiryo,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-size:15px;line-height:1.65}
+button,select{font:inherit}button{cursor:pointer}a{color:#175e54;text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #cf8e35;outline-offset:3px}
+.wrap{width:min(1100px,calc(100% - 32px));margin-inline:auto}.hero{background:linear-gradient(115deg,#12382e 0%,#205a4b 74%,#37725e 100%);color:#fff;padding:30px 0 28px}
+.eyebrow{font-size:11px;font-weight:750;letter-spacing:.15em;color:#c9e5d6}.hero h1{font-size:clamp(29px,6vw,52px);letter-spacing:-.05em;line-height:1.3;margin:6px 0 10px;font-weight:840}
+.hero p{max-width:680px;color:#d8eadd;margin:0}.hero-meta{margin-top:16px;display:flex;flex-wrap:wrap;gap:8px}.hero-meta span{font-size:12px;color:#ecf5ee;border:1px solid #719a86;border-radius:50px;padding:4px 10px}
+main{padding:22px 0 56px}section{margin:0 0 32px}h2{font-size:clamp(21px,4.2vw,27px);line-height:1.35;letter-spacing:-.03em;margin:0 0 7px}p.subtitle{margin:0 0 16px;color:var(--sub);font-size:13px}
+.map-area{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
+.map-top{padding:16px 16px 12px}.map-nav{display:flex;gap:8px;overflow-x:auto;padding:2px 0 4px;scrollbar-width:thin}.map-btn{border:1px solid #ceded3;background:#f6faf6;color:var(--ink);border-radius:99px;padding:9px 15px;white-space:nowrap;min-height:44px;font-size:13px;font-weight:700}.map-btn[aria-pressed=true]{background:var(--dark);color:white;border-color:var(--dark)}
+.map-frame{position:relative;background:linear-gradient(135deg,#e4ece5,#d5e1d7);height:clamp(265px,48vw,380px)}.map-frame iframe{border:0;width:100%;height:100%;display:block}.map-bottom{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:11px 16px;color:var(--sub);font-size:12px}.map-bottom strong{color:var(--ink)}
+.map-bottom a{font-weight:800;white-space:nowrap}.map-caption{font-size:12px;color:#56695f;margin-top:9px}
+.picks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.pick{background:#fff;border:1px solid var(--line);border-radius:15px;padding:17px 16px;box-shadow:var(--shadow)}
+.pick small{display:block;color:var(--green);font-weight:850;font-size:11px;letter-spacing:.07em}.pick h3{font-size:18px;margin:6px 0 3px;line-height:1.4}.pick .price{font-size:19px;font-weight:870;letter-spacing:-.03em}.pick p{color:var(--sub);font-size:13px;margin:7px 0 12px}.pick button{border:0;background:#e9f2ea;color:var(--dark);padding:8px 12px;border-radius:9px;font-weight:800;min-height:42px}
+.toolbar{background:white;border:1px solid var(--line);border-radius:15px;padding:12px 14px;margin:0 0 16px;display:flex;flex-wrap:wrap;align-items:end;gap:12px;box-shadow:var(--shadow)}
+.field{display:flex;flex-direction:column;gap:4px;min-width:155px;flex:1}.field label{color:#425b50;font-size:12px;font-weight:740}.field select{width:100%;background:#fff;border:1px solid #aebfb4;border-radius:9px;padding:10px 32px 10px 11px;color:var(--ink);min-height:44px}
+.reset{min-height:44px;border-radius:9px;padding:10px 12px;background:#fff;border:1px solid #aebfb4;color:var(--ink);font-weight:700}
+.result-count{font-size:13px;color:var(--sub);margin:2px 0 15px}.result-count strong{color:var(--ink)}
+.list{display:grid;gap:13px}.shop{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:var(--shadow);scroll-margin-top:16px}
+.shop-head{display:flex;align-items:start;gap:12px}.rank{width:35px;height:35px;flex:0 0 35px;display:grid;place-items:center;border-radius:11px;color:#fff;background:var(--dark);font-size:13px;font-weight:850}.shop h3{font-size:20px;line-height:1.4;letter-spacing:-.03em;margin:0 0 3px}.subhead{color:var(--sub);font-size:13px;margin:0}
+.shop-price{margin-left:auto;text-align:right;white-space:nowrap}.shop-price strong{font-size:18px;display:block}.shop-price small{display:block;font-size:11px;color:var(--sub)}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin:11px 0 14px}.tag{display:inline-block;background:#e9f2ea;color:#245748;font-size:11px;font-weight:780;padding:4px 9px;border-radius:20px}.tag.warn{color:#805719;background:#f9efdd}
+.shop-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:0 0 14px}.info{border-top:1px solid #e4e9e4;padding:10px 0 0}.info h4{font-size:12px;margin:0 0 4px;color:var(--sub)}.info p{margin:0;font-size:13px}
+.detail{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:11px 12px;background:#f7f9f6;border-radius:10px;margin:0 0 14px}.detail div{font-size:12px}.detail span{font-weight:800;display:block;color:#476153;font-size:11px;margin-bottom:2px}
+.links{display:flex;flex-wrap:wrap;gap:9px}.linkbtn{font-size:13px;min-height:42px;padding:9px 13px;border:1px solid #aac3b6;border-radius:9px;font-weight:780;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;background:#fff}.linkbtn.primary{background:#1e5b4b;color:#fff;border-color:#1e5b4b}.linkbtn:hover{text-decoration:none;background:#edf5ef}.linkbtn.primary:hover{background:#164537}
+.note{background:#eff4eb;border-left:4px solid #658c73;border-radius:0 10px 10px 0;padding:12px 14px;color:#435b4d;font-size:13px}.note strong{color:#203c2e}
+table{width:100%;border-collapse:collapse;background:#fff;font-size:13px;min-width:650px}th{text-align:left;background:#e9f1eb;font-size:12px}th,td{border-bottom:1px solid #e3e9e3;padding:11px 12px;vertical-align:top}td:first-child{font-weight:730}.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:13px}
+.sources{display:flex;flex-wrap:wrap;gap:8px;color:#52685c;font-size:12px;margin:12px 0}
+footer{border-top:1px solid #dfe6df;background:#f0f4ee;padding:24px 0 38px;color:#526458;font-size:12px}.foot-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.share{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:42px;border-radius:9px;background:#fff;border:1px solid #aac3b6;color:var(--dark);font-weight:750;padding:9px 14px}
+.empty{padding:25px;text-align:center;border:1px dashed #b5c5ba;background:#fff;border-radius:13px;color:var(--sub)}
+@media(max-width:690px){.hero{padding:24px 0}.wrap{width:min(100% - 24px,1100px)}main{padding:16px 0 42px}.picks{grid-template-columns:1fr}.pick{padding:13px 15px}.pick h3{font-size:17px}.toolbar{gap:8px;padding:11px}.field{min-width:calc(50% - 6px)}.shop{padding:14px}.shop h3{font-size:18px}.shop-price strong{font-size:16px}.shop-grid{grid-template-columns:1fr;gap:8px}.shop-head{gap:10px}.rank{width:31px;height:31px;flex-basis:31px}.map-top{padding:12px}.map-frame{height:280px}.detail{grid-template-columns:1fr}.links a{flex:1 1 auto}.hero-meta{margin-top:12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head>
+<body><header class="hero"><div class="wrap">
+<div class="eyebrow">UMEDA · SUSHI LUNCH GUIDE / 2026.11</div>
+<h1>梅田で、寿司ランチ。</h1>
+<p>口コミの「おいしい」だけで決めない。<br>ネタ、値段、行列、座り心地、駅からの位置まで。<strong>寿司専門店・職人系を優先</strong>して比較しました。</p>
+<div class="hero-meta"><span>2026年11月22日調査</span><span>本命6店＋参考1店</span><span>週末利用を意識</span></div>
+</div></header>
+<main class="wrap">
+<section aria-labelledby="map-title"><h2 id="map-title">01　まず、場所で選ぶ</h2><p class="subtitle">最初に地図を見て、気になる店に切り替え。各店の住所と道順も開けます。</p>
+<div class="map-area">
+<div class="map-top"><div class="map-nav" id="mapNav" role="group" aria-label="地図に表示する店"><button class="map-btn" type="button" aria-pressed="true">福すし</button></div></div>
+<div class="map-frame"><iframe id="mapIframe" title="福すしの位置（Googleマップ）" src="https://maps.google.com/maps?q=%E7%A6%8F%E3%81%99%E3%81%97%20%E3%83%9B%E3%83%AF%E3%82%A4%E3%83%86%E3%82%A3%E6%A2%85%E7%94%B0&z=15&output=embed" referrerpolicy="no-referrer-when-downgrade" loading="eager" allowfullscreen></iframe></div>
+<div class="map-bottom"><span id="mapSelected" aria-live="polite"><strong>福すし</strong> · ホワイティうめだ</span><a id="mapOpen" href="https://www.google.com/maps/search/?api=1&query=%E7%A6%8F%E3%81%99%E3%81%97%20%E3%83%9B%E3%83%AF%E3%82%A4%E3%83%86%E3%82%A3%E6%A2%85%E7%94%B0" target="_blank" rel="noopener noreferrer">Googleマップで開く ↗</a></div></div>
+<p class="map-caption">※地図は選択中の<strong>1店</strong>の位置を表示します。一覧の全店同時ピンではありません。地図が表示されない場合は「Googleマップで開く」を利用してください。</p></section>
+<section aria-labelledby="picks-title"><h2 id="picks-title">02　迷ったら、この3店</h2><p class="subtitle">全店の順位ではなく、目的別の入口です。価格は確認できたランチメニューの税込額。</p><div class="picks">
+<article class="pick"><small>バランス重視</small><h3>福すし</h3><div class="price">1,200〜1,800円</div><p>駅近・握り定食・名物の巻物。最初の一軒に。</p><button type="button" data-focus="fuku">口コミと場所を見る</button></article>
+<article class="pick"><small>ネタと満腹感</small><h3>魚心 梅田店</h3><div class="price">1,000〜1,600円</div><p>大きなネタと赤だし。食べ応えを重視する人へ。</p><button type="button" data-focus="uoshin">口コミと場所を見る</button></article>
+<article class="pick"><small>落ち着いた昼食</small><h3>寿司 なかご</h3><div class="price">1,650〜3,630円</div><p>西梅田の広めの店舗で、寿司＋小鉢をゆっくり。</p><button type="button" data-focus="nakago">口コミと場所を見る</button></article>
+</div></section>
+<section aria-labelledby="list-title"><h2 id="list-title">03　口コミを読んで比較</h2><p class="subtitle">よかった点だけでなく、不満・注意点も記載。各店に元口コミとメニューへのリンク付き。</p>
+<div class="toolbar">
+<div class="field"><label for="budget">昼の予算</label><select id="budget"><option value="all">すべての価格</option><option value="1500">〜1,500円で選べる</option><option value="2500">〜2,500円で選べる</option><option value="higher">2,500円以上もOK</option></select></div>
+<div class="field"><label for="area">エリア</label><select id="area"><option value="all">梅田全域</option><option value="east">東梅田・阪急側</option><option value="west">大阪駅・西梅田側</option></select></div>
+<div class="field"><label for="style">利用スタイル</label><select id="style"><option value="all">こだわらない</option><option value="seated">座って食べる</option><option value="solo">一人でも気軽</option><option value="chat">会話しながら</option></select></div>
+<div class="field"><label for="sort">並び順</label><select id="sort"><option value="recommended">おすすめ優先</option><option value="price">予算の安い順</option><option value="name">名前順</option></select></div>
+<button class="reset" type="button" id="reset">条件をクリア</button></div>
+<div class="result-count" id="resultCount" aria-live="polite">候補を表示中</div>
+<div id="shopList" class="list"><p>一覧を読み込んでいます。表示できない場合はページの再読込をお試しください。</p></div>
+</section>
+<section aria-labelledby="table-title"><h2 id="table-title">04　価格と特徴を一目で</h2><p class="subtitle">横にスクロールして比較できます。ランチの開始価格と、実際の食事代の目安は異なります。</p>
+<div class="table-wrap"><table><thead><tr><th>店</th><th>ランチの価格例</th><th>場所</th><th>口コミの強み</th><th>注意点</th></tr></thead><tbody>
+<tr><td>福すし</td><td>定食1,200円／一半1,800円</td><td>ホワイティ</td><td>旬ネタ・巻物</td><td>昼の混雑、シャリの好み</td></tr>
+<tr><td>魚心 梅田店</td><td>定食1,000〜1,600円</td><td>東通り</td><td>大ぶりのネタ・赤だし</td><td>席や混雑によって落ち着きに差</td></tr>
+<tr><td>寿司 なかご</td><td>紅1,650円／碧2,420円</td><td>西梅田</td><td>寿司以外の品・空間</td><td>片付けの早さに指摘</td></tr>
+<tr><td>立ち寿し しおや</td><td>限定ランチ1,000円の訪問例</td><td>新梅田食道街</td><td>厚いネタ・手早さ</td><td>立ち食い、限定数・売切れ</td></tr>
+<tr><td>鮨割烹 のの</td><td>並握り1,580円／御膳3,500円</td><td>お初天神</td><td>寿司＋割烹料理</td><td>週末の定食提供は要確認</td></tr>
+<tr><td>すし酒場 さしす</td><td>単品制・利用目安1,500〜3,000円</td><td>ホワイティ</td><td>創作寿司・一品料理</td><td>行列、追加注文で予算増</td></tr>
+<tr><td>函太郎（参考）</td><td>施設公表ランチ予算3,000円〜</td><td>KITTE大阪</td><td>ネタの厚み</td><td>回転寿司系・会計上昇</td></tr>
+</tbody></table></div></section>
+<section><div class="note"><strong>選び方の方針：</strong> 今回は量販型・回転寿司チェーンより、握りの内容や職人仕事が伝わる店を優先しました。大起水産は比較候補から除外。函太郎は前回の紹介を残すため<strong>参考候補</strong>に変更しています。価格・メニュー・混雑・口コミは調査時点の情報で、当日の提供・空席を保証するものではありません。</div></section>
+</main>
+<footer><div class="wrap foot-inner"><div><strong>梅田 寿司ランチ比較</strong><br>2026年11月22日調査。口コミは個別の訪問談を要約し、一般化しないよう注意しています。<br>情報の訂正・最新営業条件は各店舗の公式ページで確認してください。</div><div><button class="share" id="share" type="button">このページのURLを共有 ↗</button><div id="shareMessage" role="status" style="margin-top:5px"></div></div></div></footer>
+<noscript><div class="wrap"><p>JavaScriptが無効なため操作式一覧は表示できません。上の比較表と、地図の外部リンクをご利用ください。</p></div></noscript>
+<script>
+(function(){
+"use strict";
+const shops=[
+{id:"fuku",name:"福すし ホワイティ梅田店",short:"福すし",area:"east",areaLabel:"ホワイティうめだ・ノースモール1",address:"大阪府大阪市北区角田町 梅田地下街2-8 WHITYうめだ ノースモール1",budget:1200,price:"1,200〜1,800円",priceNote:"ランチ定食のメニュー価格",featured:"にぎり定食1,200円／一半1,800円（握り10貫＋幸福巻2貫）",hours:"ランチ11:00〜16:00（土日も）",style:["seated","solo","chat"],good:"巻物と旬ネタの満足感が評価され、シャリの温かさや接客についても好意的な口コミ。駅から近く、ランチを選びやすい。",bad:"週末12時前後に列が伸びた訪問例。シャリの甘さ・柔らかさは好みが分かれる。",tags:["職人系","週末ランチあり"],review:"https://tabelog.com/osaka/A2701/A270101/27016691/dtlrvwlst/",menu:"https://www.hotpepper.jp/strJ000447161/lunch/",official:"https://fukususi-whitey-umedaten.owst.jp/"},
+{id:"uoshin",name:"元祖ぶっちぎり寿司 魚心 梅田店",short:"魚心",area:"east",areaLabel:"東通り・堂山町",address:"大阪府大阪市北区堂山町4-16",budget:1000,price:"1,000〜1,600円",priceNote:"ランチ定食のメニュー価格",featured:"まんぷく10貫1,000円／上まんぷく12貫1,400円／ぶっちぎり1,200円",hours:"11:00開店／ランチ終了時刻は未確認",style:["seated","solo","chat"],good:"大きなネタの食べ応えと赤だしが繰り返し好評。量を重視するなら強い候補。",bad:"混雑や座る位置次第で慌ただしいという声も。落ち着いた会食を最重視するなら他店が無難。",tags:["大ネタ","コスパ"],review:"https://www.hotpepper.jp/strJ000015118/report/",menu:"https://uoshin-umeda.owst.jp/",official:"https://uoshin-umeda.owst.jp/"},
+{id:"nakago",name:"寿司 なかご ヒルトンプラザウエスト店",short:"寿司 なかご",area:"west",areaLabel:"西梅田駅すぐ・ヒルトンプラザウエストB2F",address:"大阪府大阪市北区梅田2-2-2 ヒルトンプラザウエスト B2F",budget:1650,price:"1,650〜3,630円",priceNote:"代表ランチセット価格",featured:"紅1,650円／碧2,420円／琥珀3,630円（米沢牛付き）",hours:"ランチ11:00〜15:00（料理L.O.14:00の掲載）",style:["seated","solo","chat"],good:"寿司に加えて小鉢や茶碗蒸しも楽しめ、落ち着いた店内・丁寧な応対への好評が複数。",bad:"食器を下げる速さが慌ただしいという指摘や、予約サイトのポイント処理に関する不満がある。",tags:["ゆったり","予約対応"],review:"https://restaurant.ikyu.com/123707/reviews?meal_period=lunch",menu:"https://tabelog.com/osaka/A2701/A270101/27140627/dtlmenu/lunch/",official:"https://www.hotpepper.jp/strJ003762173/"},
+{id:"shioya",name:"立ち寿し しおや",short:"立ち寿し しおや",area:"east",areaLabel:"新梅田食道街・阪急大阪梅田側",address:"大阪府大阪市北区角田町9-28 新梅田食道街",budget:1000,price:"目安1,000〜2,000円",priceNote:"限定ランチ1,000円の訪問例あり",featured:"2026年10月の口コミに12貫＋赤だし1,000円（限定10食）の例",hours:"11:30開店",style:["solo"],good:"厚みのあるネタ、職人の握り、手早い提供に好評。さっと食べたい一人ランチ向け。",bad:"立ち食いのため長居や会話向きではない。限定ランチは数量が少なく売切れもあり得る。",tags:["立ち食い","数量限定注意"],review:"https://tabelog.com/osaka/A2701/A270101/27085398/dtlrvwlst/",menu:"https://www.kk-shioya.co.jp/location_tachizusi.html",official:"https://www.kk-shioya.co.jp/location_tachizusi.html"},
+{id:"nono",name:"鮨割烹 のの 梅田お初天神店",short:"鮨割烹 のの",area:"east",areaLabel:"お初天神・東梅田駅徒歩約2分",address:"大阪府大阪市北区曽根崎2-11-23 銀鍋ビル1F",budget:1580,price:"1,580円〜／御膳3,500円",priceNote:"安い定食の週末提供は要確認",featured:"並握り8貫定食1,580円／上握り10貫2,580円／のの御膳3,500円",hours:"11:30開店。日曜は定食内容に要注意",style:["seated","chat"],good:"寿司と割烹料理を一緒に楽しめる。ランチの味・ボリュームへの満足、料理の見栄えを評価する声。",bad:"2026年7月に『週末は狙いのランチがなかった』との口コミ。席のみ利用でお通し550円の案内もあり、条件確認が大切。",tags:["寿司＋割烹","週末メニュー注意"],review:"https://restaurant.ikyu.com/122578/reviews",menu:"https://nono-umeda.jp/umeda/menu/",official:"https://nonoohatsu.owst.jp/"},
+{id:"sashisu",name:"すし酒場 さしす ホワイティうめだ店",short:"すし酒場 さしす",area:"east",areaLabel:"ホワイティうめだ・ノースモール2",address:"大阪府大阪市北区角田町 梅田地下街2-8 ノースモール2",budget:1500,price:"食事目安1,500〜3,000円",priceNote:"単品注文のため推定（確定価格ではない）",featured:"本マグロ三昧などの単品／創作寿司。一部メニューは2貫150円〜の案内",hours:"11:00開店",style:["seated","solo"],good:"本マグロ三昧や創作メニュー、寿司と一品料理を気軽につまめる雰囲気が好評。",bad:"行列になりやすい。単品を追加していくと、最終会計はセット定食より高くなり得る。",tags:["寿司酒場","行列注意"],review:"https://tabelog.com/osaka/A2701/A270101/27121470/dtlrvwlst/",menu:"https://tabelog.com/osaka/A2701/A270101/27121470/dtlmenu/",official:"https://joujou.co.jp/shop/sashisu_whiteyumeda/"},
+{id:"kantaro",name:"函館グルメ回転ずし 函太郎 KITTE大阪店",short:"函太郎（参考）",area:"west",areaLabel:"JR大阪駅直結・KITTE大阪5F",address:"大阪府大阪市北区梅田3-2-2 KITTE大阪5F",budget:3000,price:"3,000円〜",priceNote:"KITTE大阪のランチ予算表示",featured:"好みのネタを皿単位で注文する回転寿司系",hours:"11:00開店・予約不可",style:["seated","solo"],good:"海老の厚み、青魚やサーモンの脂など、個別のネタへの具体的な好評あり。",bad:"回転寿司チェーン系のため今回は参考扱い。高単価の皿を重ねると費用が上がりやすい。",tags:["参考候補","回転寿司系"],review:"https://tabelog.com/osaka/A2701/A270101/27143824/dtlrvwlst/",menu:"https://osaka.jp-kitte.jp/shop/index.jsp?bf=1&fmt=6&shopid=151400",official:"https://osaka.jp-kitte.jp/shop/index.jsp?bf=1&fmt=6&shopid=151400"}
+];
+const $=id=>document.getElementById(id);
+const mapsUrl=s=>"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(s.name+" "+s.address+" 日本");
+let active="fuku";
+function renderMap(){
+const current=shops.find(s=>s.id===active)||shops[0];
+$("mapNav").innerHTML=shops.map(s=>'<button type="button" class="map-btn" data-map="'+s.id+'" aria-pressed="'+(s.id===active?'true':'false')+'">'+s.short+"</button>").join("");
+$("mapIframe").src="https://maps.google.com/maps?q="+encodeURIComponent(current.name+" "+current.address)+"&z=16&output=embed";
+$("mapIframe").title=current.name+" の地図";
+$("mapSelected").innerHTML="<strong>"+current.short+"</strong> · "+current.areaLabel;
+$("mapOpen").href=mapsUrl(current);
+}
+function shopHtml(s,i){
+const tags=s.tags.map(t=>'<span class="tag'+(/注意|参考/.test(t)?' warn':'')+'">'+t+"</span>").join("");
+return '<article class="shop" id="shop-'+s.id+'"><div class="shop-head"><span class="rank">'+(s.id==="kantaro"?"参考":String(i+1))+'</span><div><h3>'+s.name+'</h3><p class="subhead">'+s.areaLabel+'</p></div><div class="shop-price"><strong>'+s.price+'</strong><small>'+s.priceNote+'</small></div></div><div class="tags">'+tags+'</div><div class="shop-grid"><div class="info"><h4>◎ 口コミでよかった点</h4><p>'+s.good+'</p></div><div class="info"><h4>△ 口コミ・利用上の注意</h4><p>'+s.bad+'</p></div></div><div class="detail"><div><span>メニューの代表例</span>'+s.featured+'</div><div><span>住所・ランチ時刻</span>'+s.address+'<br>'+s.hours+'</div></div><div class="links"><a class="linkbtn primary" target="_blank" rel="noopener noreferrer" href="'+mapsUrl(s)+'">地図・道順 ↗</a><a class="linkbtn" target="_blank" rel="noopener noreferrer" href="'+s.menu+'">メニュー・価格 ↗</a><a class="linkbtn" target="_blank" rel="noopener noreferrer" href="'+s.review+'">実際の口コミ ↗</a><a class="linkbtn" target="_blank" rel="noopener noreferrer" href="'+s.official+'">店舗情報 ↗</a><button class="linkbtn" type="button" data-map="'+s.id+'">上の地図に表示 ↑</button></div></article>';
+}
+function renderList(){
+const budget=$("budget").value,area=$("area").value,style=$("style").value,sort=$("sort").value;
+let items=shops.filter(s=>(budget==="all"||(budget==="higher"?s.budget>=2500:s.budget<=Number(budget)))&&(area==="all"||s.area===area)&&(style==="all"||s.style.includes(style)));
+if(sort==="price")items.sort((a,b)=>a.budget-b.budget);
+if(sort==="name")items.sort((a,b)=>a.name.localeCompare(b.name,"ja"));
+$("resultCount").innerHTML='<strong>'+items.length+"店</strong>を表示（参考候補は末尾または価格順）";
+$("shopList").innerHTML=items.length?items.map((s,i)=>shopHtml(s,i)).join(""):'<div class="empty">該当する店がありません。「条件をクリア」で全件を確認できます。</div>';
+}
+function focusShop(id){
+if(!shops.some(s=>s.id===id))return;
+active=id;renderMap();
+if(!$("shop-"+id)){["budget","area","style"].forEach(k=>$(k).value="all");$("sort").value="recommended";renderList();}
+const target=$("shop-"+id);if(target)target.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"start"});
+}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-map],[data-focus]");if(!b)return;const id=b.getAttribute("data-map")||b.getAttribute("data-focus");if(b.hasAttribute("data-focus")){focusShop(id)}else{active=id;renderMap();if(b.closest(".shop"))$("map-title").scrollIntoView({behavior:"smooth",block:"start"});}});
+["budget","area","style","sort"].forEach(id=>$(id).addEventListener("change",renderList));
+$("reset").addEventListener("click",()=>{["budget","area","style"].forEach(id=>$(id).value="all");$("sort").value="recommended";renderList();});
+$("share").addEventListener("click",async()=>{try{if(navigator.share){await navigator.share({title:document.title,url:location.href});return;}if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(location.href);$("shareMessage").textContent="URLをコピーしました";return;}window.prompt("このURLをコピーしてください",location.href);}catch(err){if(err&&err.name!=="AbortError")window.prompt("このURLをコピーしてください",location.href);}});
+renderMap();renderList();
+})();
+</script></body></html>
